@@ -1,0 +1,14 @@
+/* style.css */
+
+header {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    font-family:'Roboto', 'sans-serif';
+
+}
+header .headerlogo {
+    background-color: #1F2937;
+    color: hsl(270, 69%, 49%);
+    font-size: 24px;
+
+}
